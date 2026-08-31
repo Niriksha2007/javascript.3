@@ -1,0 +1,30 @@
+{
+    "student":[
+        {
+            "id":1,
+            "name":"radhe"
+        },
+        {
+            "id":2,
+            "name":"shyam"
+        },
+        {
+            "id":3,
+            "name":"madhav"
+        }
+    ],
+    "trainer":[
+        {
+            "id":1,
+            "name":"love porwal"
+        },
+        {
+            "id":2,
+            "name":"priyvrat"
+        },
+         {
+            "id":3,
+            "name":"megha"
+        }
+    ]
+}
